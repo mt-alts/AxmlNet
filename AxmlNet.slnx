@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AxmlNet.Test/AxmlNet.Test.csproj" />
+  <Project Path="AxmlNet/AxmlNet.csproj" />
+</Solution>
